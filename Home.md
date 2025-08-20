@@ -2,6 +2,7 @@ Proyecto App de mascotas en Adopción
 
 Integrantes:
 
+|Integrante|rol|
 |-|-|
 |Elizabeth Pérez González| Scrum Master|
 |Eduard Camilo Bonilla Cardenas| Equipo Desarrollador|
