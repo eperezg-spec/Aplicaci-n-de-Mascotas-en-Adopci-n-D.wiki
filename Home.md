@@ -1,8 +1,9 @@
-### Proyecto App de mascotas en Adopción
-Integrantes:
-|-|-|
-|Elizabeth Pérez González|Scrum Master|
+Proyecto App de mascotas en Adopción
 
+Integrantes:
+
+|-|-|
+|Elizabeth Pérez González| Scrum Master|
 |Eduard Camilo Bonilla Cardenas| Equipo Desarrollador|
 
 El siguiente proyecto tiene como fin facilitar la adopción de mascotas en la cuidad de Bogotá
