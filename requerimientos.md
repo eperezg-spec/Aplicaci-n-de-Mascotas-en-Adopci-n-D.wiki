@@ -1,4 +1,4 @@
-REQUERIMIENTOS FUNCIONALES Y NO FUNCIONALES
+REQUERIMIENTOS FUNCIONALES
 
 |No RF | REQUERIMIENTO FUNCIONAL | No CU | CASOS DE USO | TAREA|
 |-- | -- | -- | -- | --|
@@ -15,6 +15,11 @@ REQUERIMIENTOS FUNCIONALES Y NO FUNCIONALES
 |RF-003 | CONTROL |CU-011 | CONFIGURACIÓN DE POSTULANTE | Modificación de registro de postulante|
 |RF-004 | SALIDA | CU-12 | SALIDA | Guardado y cierre seguro|
 ----------
-|No RF | REQUERIMIENTO FUNCIONAL | No CU | CASOS DE USO | TAREA|
+REQUERIMIENTOS NO FUNCIONALES
+
+|No RNF | REQUERIMIENTO NO FUNCIONAL | No CU | CASOS DE USO | TAREA|
 |-- | -- | -- | -- | --|
-|RF-001 | CONTROL | CU-001 | SEGURIDAD | Protección de la base de datos|
+|RNF-005 | DISEÑO | CU-13 | DISEÑO PORTAL | Creación de un portal en colores claros|
+|RNF-006 | USABILIDAD | CU-14 | DISEÑO CLARO | Utilización correcta del tamaño de los iconos y espacios de distribución|
+|RNF-007 | NORMALIZACION | CU-15 | ESTANDARIZACIÓN | Programación acorde a estandares y normativas|
+
