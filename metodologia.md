@@ -1,1 +1,0 @@
-# La metodología seleccionada ha sido la SCRUM con la cual se pretende mediante el desarrollo de Springs que serán de 10 días, adelantar documentación, generar avances con el desarrollo del aplicativo y mediante daily SCRUM cada 3 días evaluar en el equipo SCRUM el estado e incidentes del proyecto.
