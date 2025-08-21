@@ -1,4 +1,4 @@
-Proyecto del 1er corte - PetMatch
+Proyecto - PetMatch
 
 : App de mascotas en Adopción
 
