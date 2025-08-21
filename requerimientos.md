@@ -7,10 +7,10 @@ REQUERIMIENTOS FUNCIONALES Y NO FUNCIONALES
 |RF-002 | VALIDACIÓN | CU-003 | VALIDACIÓN | Validación usuario con bd|
 |RF-002 | VALIDACIÓN |CU-004 | ERRORES | Enviar mensajes de advertencia|
 |RF-003 | CONTROL | CU-005 | VISITAS | Agendamiento de visita del animal para proceso adopción|
-|CU-006 | REGISTRO MASCOTAS | Inserción de animales a los registros|
-|CU-007 | REGISTRO PERSONAL | Inserción de trabajadores a los registros|
-|CU-008 | REGISTRO POSTULANTE A ADOPTAR | Insercion de personas en el registro de postulantes a adopción|
-|CU-009 | CONFIGURACIÓN DE VISITAS | Modificación de las citas agendadas de visitas|
-|CU-010 | CONFIGURACIÓN DE REGISTRO | Modificación de los trabajadores en los registros|
-|CU-011 | CONFIGURACIÓN DE POSTULANTE | Modificación de registro de postulante|
+|RF-003 | CONTROL |CU-006 | REGISTRO MASCOTAS | Inserción de animales a los registros|
+|RF-003 | CONTROL |CU-007 | REGISTRO PERSONAL | Inserción de trabajadores a los registros|
+|RF-003 | CONTROL |CU-008 | REGISTRO POSTULANTE A ADOPTAR | Insercion de personas en el registro de postulantes a adopción|
+|RF-003 | CONTROL |CU-009 | CONFIGURACIÓN DE VISITAS | Modificación de las citas agendadas de visitas|
+|RF-003 | CONTROL |CU-010 | CONFIGURACIÓN DE REGISTRO | Modificación de los trabajadores en los registros|
+|RF-003 | CONTROL |CU-011 | CONFIGURACIÓN DE POSTULANTE | Modificación de registro de postulante|
 |RF-004 | SALIDA | CU-12 | SALIDA | Guardado y cierre seguro|
