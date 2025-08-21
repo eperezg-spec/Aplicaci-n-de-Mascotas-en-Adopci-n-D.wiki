@@ -2,11 +2,11 @@ En la ciudad de Bogotá, miles de mascotas esperan ser adoptadas en diferentes f
 
 Es bajo este contexto que surge **"PetMatch"**, un aplicación móvil que nace para solucionar este problema, cuyo objetivo es facilitar y promover la adopción responsable de mascotas en la ciudad de Bogota. La aplicación servirá como un puente digital, centralizando y mostrando de forma clara y atractiva la información de los animales disponibles para adopción en los diferentes refugios asociados.
 
-Un usuario de **PetMatch **podrá:
+Un usuario de **PetMatch** podrá:
 
 1. **Explorar** un catálogo completo de mascotas (perros y gatos) disponibles para adopción en Bogotá.
 
-2. **Filtrar **su búsqueda por criterios específicos raza, edad, tamaño o sexo para encontrar a su compañero ideal.
+2. **Filtrar** su búsqueda por criterios específicos raza, edad, tamaño o sexo para encontrar a su compañero ideal.
 
 3. **Conocer información detallada** de cada mascota, incluyendo su nombre, una galería de fotos, edad, sexo, raza, un breve perfil de su personalidad (cariñoso, juguetón, tranquilo, etc.) y, lo más importante, **su historial de vacunación y estado de salud.**
 
