@@ -1,8 +1,7 @@
-Proyecto de Arquitectura II - Aplicación móvil para Adopción de Mascotas:  PetMatch
+**Proyecto de Arquitectura II - Aplicación móvil para Adopción de Mascotas:  _PetMatch_**
 
-Integrantes:
 
-|Integrantes|Correo|Rol|
+|**Integrantes|Correo|Rol**|
 |-|-|-|
 |Elizabeth Pérez González| eperezg@ucentral.edu.co| Desarrollador|
 |Eduard Camilo Bonilla Cardenas| ebonillac1@ucentral.edu.co| Desarrollador|
