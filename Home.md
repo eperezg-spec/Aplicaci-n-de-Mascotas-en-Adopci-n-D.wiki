@@ -1,4 +1,6 @@
-Proyecto App de mascotas en Adopción
+Proyecto del 1er corte - PetMatch
+
+: App de mascotas en Adopción
 
 Integrantes:
 
