@@ -3,7 +3,7 @@ REQUERIMIENTOS FUNCIONALES Y NO FUNCIONALES
 |No RF | REQUERIMIENTO FUNCIONAL | No CU | CASOS DE USO | TAREA|
 |-- | -- | -- | -- | --|
 |RF-001 | CONTROL | CU-001 | SEGURIDAD | Protección de la base de datos|
-|RF-001 |CU-002 | SOPORTE | Hacer caracterizacion de los datos y gestión|
+|RF-001 | CONTROL |CU-002 | SOPORTE | Hacer caracterizacion de los datos y gestión|
 |RF-002 | VALIDACIÓN | CU-003 | VALIDACIÓN | Validación usuario con bd|
 |CU-004 | ERRORES | Enviar mensajes de advertencia|
 |RF-003 | CONTROL | CU-005 | VISITAS | Agendamiento de visita del animal para proceso adopción|
