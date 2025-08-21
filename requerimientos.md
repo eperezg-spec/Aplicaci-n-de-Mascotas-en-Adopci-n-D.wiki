@@ -14,7 +14,7 @@ REQUERIMIENTOS FUNCIONALES Y NO FUNCIONALES
 |RF-003 | CONTROL |CU-010 | CONFIGURACIÓN DE REGISTRO | Modificación de los trabajadores en los registros|
 |RF-003 | CONTROL |CU-011 | CONFIGURACIÓN DE POSTULANTE | Modificación de registro de postulante|
 |RF-004 | SALIDA | CU-12 | SALIDA | Guardado y cierre seguro|
-
+----------
 |No RF | REQUERIMIENTO FUNCIONAL | No CU | CASOS DE USO | TAREA|
 |-- | -- | -- | -- | --|
 |RF-001 | CONTROL | CU-001 | SEGURIDAD | Protección de la base de datos|
