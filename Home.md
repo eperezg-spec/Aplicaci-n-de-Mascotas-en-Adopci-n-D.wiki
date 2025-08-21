@@ -7,5 +7,4 @@ Integrantes:
 |Elizabeth Pérez González| eperezg@ucentral.edu.co| Desarrollador|
 |Eduard Camilo Bonilla Cardenas| ebonillac1@ucentral.edu.co| Desarrollador|
 
-El siguiente proyecto tiene como fin facilitar la adopción de mascotas en la cuidad de Bogotá
-:;
+El siguiente proyecto tiene como finalidad facilitar el proceso de adopción de mascotas en la ciudad de Bogotá mediante una aplicación móvil conectada a un backend con servicios REST y una base de datos centralizada.
