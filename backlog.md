@@ -2,7 +2,7 @@
 
 |Código | HU | PHU* | Sprint 1 | Sprint 2 | Sprint 3 | Sprint 4 | Responsable|
 -- | -- | -- | -- | -- | -- | -- | --
-|HU 001 | Agendar visita | x |   |   | x |   | Elizabeth|
+|HU 001 | Agendar visita |  |   |   | x |   | Elizabeth|
 |HU 002 | Ingresar   animal nuevo | l | x |   |   |   | Camilo|
 |HU 003 | Ingresar   asistente veterinario al sistema | l | x |   |   |   | Elizabeth|
 |HU 004 | Registrar   nuevo posible dueño al sistema | l | x |   |   |   | Camilo|
