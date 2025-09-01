@@ -1,25 +1,10 @@
-REQUERIMIENTOS FUNCIONALES
-
-|No RF | REQUERIMIENTO FUNCIONAL | No CU | CASOS DE USO | TAREA|
-|-- | -- | -- | -- | --|
-|RF-001 | CONTROL | CU-001 | SEGURIDAD | Protección de la base de datos|
-|RF-001 | CONTROL |CU-002 | SOPORTE | Hacer caracterizacion de los datos y gestión|
-|RF-002 | VALIDACIÓN | CU-003 | VALIDACIÓN | Validación usuario con bd|
-|RF-002 | VALIDACIÓN |CU-004 | ERRORES | Enviar mensajes de advertencia|
-|RF-003 | CONTROL | CU-005 | VISITAS | Agendamiento de visita del animal para proceso adopción|
-|RF-003 | CONTROL |CU-006 | REGISTRO MASCOTAS | Inserción de animales a los registros|
-|RF-003 | CONTROL |CU-007 | REGISTRO PERSONAL | Inserción de trabajadores a los registros|
-|RF-003 | CONTROL |CU-008 | REGISTRO POSTULANTE A ADOPTAR | Insercion de personas en el registro de postulantes a adopción|
-|RF-003 | CONTROL |CU-009 | CONFIGURACIÓN DE VISITAS | Modificación de las citas agendadas de visitas|
-|RF-003 | CONTROL |CU-010 | CONFIGURACIÓN DE REGISTRO | Modificación de los trabajadores en los registros|
-|RF-003 | CONTROL |CU-011 | CONFIGURACIÓN DE POSTULANTE | Modificación de registro de postulante|
-|RF-004 | SALIDA | CU-12 | SALIDA | Guardado y cierre seguro|
-----------
-REQUERIMIENTOS NO FUNCIONALES
-
-|No RNF | REQUERIMIENTO NO FUNCIONAL | No CU | CASOS DE USO | TAREA|
-|-- | -- | -- | -- | --|
-|RNF-005 | DISEÑO | CU-13 | DISEÑO PORTAL | Creación de un portal en colores claros|
-|RNF-006 | USABILIDAD | CU-14 | DISEÑO CLARO | Utilización correcta del tamaño de los iconos y espacios de distribución|
-|RNF-007 | NORMALIZACION | CU-15 | ESTANDARIZACIÓN | Programación acorde a estandares y normativas|
+### REQUERIMIENTOS 
+|Código | Descripción | Rol | Usuario   Funcional|
+-- | -- | -- | --
+|RQ-01 | En   el centro de adopción se requiere agregar mascotas, registrar las   características de la misma, adicional se necesita de la asignación de   responsables de los animales quienes se encargan de cada animal. | Elizabeth | Asistente   veterinario|
+|RQ-02 | En   el centro se requiere llevar control de los interesados a adoptar animales   por lo cual se requiere registrar a los interesados con datos como dirección, teléfono, nombre, apellido, profesión con lo cual podrán acceder a   agendamiento de visitas para adopción o visita del centro | Elizabeth | Postulantes   a adopción|
+|RQ-03 | Se   requiere realizar modificaciones de los registros de asistentes veterinarios   para quitar o realizar el ingreso de nuevos asistentes con el fin de llevar   un control y quitar permisos de acceso | Elizabeth | Gestor   de asistentes veterinarios|
+|RQ-04 | Se   requiere cambiar los datos del postulante con el fin de brindar mayor   fidelidad de la información necesaria para el proceso de adopción | Elizabeth | Postulantes   a adopción|
+|RQ-05 | Se   requiere realizar las modificaciones de las visitas ya agendadas con el fin   de permitir a los postulantes cuadrar las visitas los días que posean mayor   tiempo libre | Camilo | Postulantes   a adopción|
+|RQ-06 | Se   requiere modificar los animales de la lista de adopción con el fin de tenerla   actualizada con los animales que aun están en proceso abierto o aun no han   podido ser adoptados y quitar los que ya han tenido una adopción exitosa | Camilo | Asistente   veterinario|
 
