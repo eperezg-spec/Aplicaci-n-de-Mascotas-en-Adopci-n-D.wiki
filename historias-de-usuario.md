@@ -2,7 +2,7 @@
 
 |Código | Nombre | Descripción | Responsable|
 -- | -- | -- | --
-|[HU 001](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/hu-001) | Agendar   visita | Como cliente Quiero agendar una visita Para ver el   animal que deseo adoptar | Elizabeth|
+|[HU 001](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/hu-001) | Agendar   visita | Como cliente quiero agendar una visita Para ver el   animal que deseo adoptar | Elizabeth|
 |HU 002 | Ingresar   animal nuevo | Como asistente en veterinaria quiero realizar el ingreso de un nuevo animal   al sistema para realizar el posterior manejo de registros que se necesiten | Elizabeth|
 |HU 003 | Ingresar   asistente veterinario al sistema | Como gestor de la veterinaria quiero ingresar un nuevo asistente veterinario   al sistema para que el pueda realizar manejos del sistema | Elizabeth|
 |HU 004 | Registrar   nuevo posible dueño al sistema | Como cliente quiero registrarme en el sistema para enviar una   solicitud de adopción de un animal | Elizabeth|
