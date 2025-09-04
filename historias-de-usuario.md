@@ -1,14 +1,19 @@
 ### Historias de usuario
 
-|Código | Nombre | Descripción | Responsable|
+
+|Código | Nombre | Descripción | responsable|
 -- | -- | -- | --
-|[HU 001](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/hu-001) | Agendar   visita | Como cliente quiero agendar una visita Para ver el   animal que deseo adoptar | Elizabeth|
-|HU 002 | Ingresar   animal nuevo | Como asistente en veterinaria quiero realizar el ingreso de un nuevo animal   al sistema para realizar el posterior manejo de registros que se necesiten | Elizabeth|
-|HU 003 | Ingresar   asistente veterinario al sistema | Como gestor de la veterinaria quiero ingresar un nuevo asistente veterinario   al sistema para que el pueda realizar manejos del sistema | Elizabeth|
-|HU 004 | Registrar   nuevo posible dueño al sistema | Como cliente quiero registrarme en el sistema para enviar una   solicitud de adopción de un animal | Elizabeth|
-|HU 005 | Modificar   agendamiento de visitas | Como cliente quiero cambiar el día de la cita o   cancelar para tener flexibilidad en las citas | Elizabeth|
-|HU 006 | Gestión   de asistentes | Como gestor de la veterinaria quiero quitar a un asistente veterinario del   sistema para controlar el acceso de los trabajadores que ya no laboran en el   centro | Elizabeth|
-|HU 007 | Modificación   datos del postulante | Como cliente quiero cambiar mis datos del registro como   teléfono, correo, dirección y ocupación para tener mis datos actualizados | Elizabeth|
+|HU 001 | Registrar cliente en sistema | Como   cliente quiero registrarme en el sistema para realizar una adopción | Elizabeth|
+|HU 002 | Modificación   datos del cliente | Yo   como cliente quiero cambiar mis datos de registro como teléfono, correo, dirección y ocupación para tener mis datos actualizados | Elizabeth|
+|HU 003 | Descargar   formulario | Como   gestor veterinario quiero que los clientes puedan descargar el formulario   para facilitar su comprensión | Elizabeth|
+|HU 004 | Subida   del formulario | Como   gestor de la veterinaria quiero que los usuarios puedan diligenciar el   formulario y subirlo al sistema para facilitar la adopción | Elizabeth|
+|HU 005 | Revisión   del formulario | Como   gestor deseo ver un listado de chochín que me facilite la revisión del   formulario para evaluar eficientemente al cliente | Elizabeth|
+|HU 006 | Selección   de la mascota | Como   gestor quiero que aquel cliente apto para adoptar pueda seleccionar el animal   que quiere para facilitar el papeleo de la adopción | Elizabeth|
+|HU 007 | Ingresar   asistente veterinario al sistema | Como   gestor de la veterinaria quiero ingresar un nuevo asistente veterinario al   sistema para que él pueda realizar manejos del sistema | Elizabeth|
+|HU 008 | Ingresar   animal nuevo | Como   asistente en veterinaria quiero realizar el ingreso de un nuevo animal al   sistema para facilitar la elección de los animales | Elizabeth|
+
+
+
 
 
 
