@@ -10,4 +10,7 @@
 |CU006 | Selección   de la mascota | Alta|
 |CU007 | Ingresar   asistente | Media|
 |CU008 | Ingresar   animal | Media|
+|CU009 | Crear   DB | Media|
+|CU010 | Conectar   clases con DB | Media|
+
 
