@@ -1,8 +1,11 @@
 
- ### N°1
-Fecha: 18/09/2025 Hora: 9:45 am
-> `Daily 1` Sprint 1
-    
+
+
+>  ### N°1 `Daily 1` Sprint 1
+>  Fecha: 18/09/2025 Hora: 9:45 am
+>  * Invitados > Product owner:
+>  * Asistentes > Scrum master/desarrollador: Elizabeth Perez-Edward Bonilla
+ 
 |HU | Desarrollador | Que he hecho | Que bloqueantes | Que voy a hacer|
 -- | -- | -- | -- | --
 |[HU 008](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-008)-Ingresar animal nuevo | Camilo | Realice   una clase mascota con sus atributos | N.H.B | Voy a crear y conectar la base de datos a las clases|
