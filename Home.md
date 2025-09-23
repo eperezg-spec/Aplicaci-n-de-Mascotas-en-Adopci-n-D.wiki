@@ -1,4 +1,4 @@
-**PetMatch - Aplicación Móvil para la Adopción de Mascotas**
+**## PetMatch - Aplicación Móvil para la Adopción de Mascotas**
 
 PetMatch es una aplicación móvil diseñada para facilitar y promover la adopción responsable de mascotas en Bogotá. La aplicación funciona como un puente digital entre refugios de animales y potenciales adoptantes, permitiendo visualizar de manera centralizada los perfiles de mascotas disponibles con información detallada como nombre, edad, sexo, historial de vacunación junto con sus respectivas fotografías. De igual forma, los usuarios podrán filtrar búsquedas por criterios específicos como la especie (perro o gato), el sexo (femenino o masculino) y la ubicación (un barrio especifico de Bogotá). 
 
