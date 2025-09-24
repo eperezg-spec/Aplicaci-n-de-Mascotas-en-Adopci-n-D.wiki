@@ -3,7 +3,7 @@ Para el desarrollo de la aplicación móvil PetMatch de nuestro proyecto, se ado
 
 Continuando con lo anterior, la metodología seleccionada también es ideal para el desarrollo de la aplicación por su flexibilidad, capacidad para priorizar funcionalidades clave y su énfasis en la mejora continua. 
 
-## **Roles del Equipo Scrum **
+## **Roles del Equipo Scrum**
 Los roles asignados para su realización son: 
 
 |**Rol**|**Encargado**|
