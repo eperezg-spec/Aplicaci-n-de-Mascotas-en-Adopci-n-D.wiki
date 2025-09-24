@@ -58,6 +58,6 @@ Revisión de formularios y preparación para su producción, realización de la 
 
 **Entorno de Desarrollo:** IntelliJ IDEA como IDE principal.
 
-**Control de Versiones: ** se realizara utilizando GitHub para el repositorio que se llevará de la app.
+**Control de Versiones:** se realizara utilizando GitHub para el repositorio que se llevará de la app.
 
-_**Justificación: **_La combinación de Spring Boot para el backend y Flutter para el frontend representa un stack moderno y eficiente para el desarrollo de PetMatch. Spring Boot, con su amplia adopción en la industria, garantiza estabilidad y facilidad de mantenimiento, mientras que Flutter permite una experiencia de usuario consistente y de alto rendimiento en ambas plataformas móviles. La elección de PostgreSQL asegura la confiabilidad en el manejo de datos críticos para el proceso de adopción, y el conjunto de herramientas de apoyo optimiza la colaboración y productividad del equipo.
+_**Justificación:**_ La combinación de Spring Boot para el backend y Flutter para el frontend representa un stack moderno y eficiente para el desarrollo de PetMatch. Spring Boot, con su amplia adopción en la industria, garantiza estabilidad y facilidad de mantenimiento, mientras que Flutter permite una experiencia de usuario consistente y de alto rendimiento en ambas plataformas móviles. La elección de PostgreSQL asegura la confiabilidad en el manejo de datos críticos para el proceso de adopción, y el conjunto de herramientas de apoyo optimiza la colaboración y productividad del equipo.
