@@ -1,4 +1,4 @@
-**## Metodología implementada para el Proyecto PetMatch**
+## **Metodología implementada para el Proyecto PetMatch**
 Para el desarrollo de la aplicación móvil PetMatch de nuestro proyecto, se adoptará la metodología ágil Scrum, ya que esta nos permitirá gestionar le proyecto de manera iterativa e incremental, también nos permite que se vayan haciendo avances frecuentes en las entregas que se van haciendo del mismo y adaptar los cambios que sean necesarios de forma constante. Por lo que este enfoque no solo facilita la colaboración constante entre los miembros del equipo, sino que también asegura que cada incremento del producto se alinee con las necesidades de los usuarios que la van a emplear y los refugios en donde se encuentran las mascotas.
 
 Continuando con lo anterior, la metodología seleccionada también es ideal para el desarrollo de la aplicación por su flexibilidad, capacidad para priorizar funcionalidades clave y su énfasis en la mejora continua. 
