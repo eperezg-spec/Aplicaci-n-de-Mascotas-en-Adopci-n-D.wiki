@@ -25,3 +25,16 @@ HU | Desarrollador | Que he hecho | Que bloqueantes | Que voy a hacer
 [HU 007](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-007)-Ingresar asistente veterinario al sistema | Elizabeth | cree   las clases asistente repositorio, asistente servicio y asistente controlador   dentro de los packages | N.H.B | Voy   a realizar pruebas get  y post
 
 
+***
+>  ### N°3 `Daily 3` Sprint 1
+>  Fecha: 23/09/2025 Hora: 9:00 am
+>  * Invitados > Product owner:
+>  * Asistentes > Scrum master/desarrollador: Elizabeth Perez-Edward Bonilla
+
+HU | Desarrollador | Que he hecho | Que bloqueantes | Que voy a hacer
+-- | -- | -- | -- | --
+HU 008-Ingresar animal nuevo | Camilo | Cree   la base de datos y el usuario en postgresql | N.H.B | Voy   a realizar pruebas get y post
+HU 001-Registrar cliente en sistema | Camilo | Realice   la conexión de la base de datos | N.H.B | Voy   a realizar pruebas get y post
+HU 007-Ingresar asistente veterinario al sistema | Elizabeth | Realice   las pruebas con el get y post | N.H.B | Empezar   sprint 2
+
+
