@@ -10,7 +10,7 @@ PetMatch elimina las barreras de información, haciendo que el proceso de encont
 
 | Integrante | Correo | Rol |
 | ---- | ---- | ---- |
-| **Elizabeth Pérez González ** | **eperezg@ucentral.edu.co** | **Desarrolladora** |
-| **Eduard Camilo Bonilla Cardenas** | **ebonillac1@ucentral.edu.co** | **Desarrollador** |
-| **Giovanny Alexander Briceño Riveros** | **gbricenor@ucentral.edu.co** | **Asesor y Supervisor** |
+| **Elizabeth Pérez González** | eperezg@ucentral.edu.co | **Desarrolladora** |
+| **Eduard Camilo Bonilla Cardenas** | ebonillac1@ucentral.edu.co | **Desarrollador** |
+| **Giovanny Alexander Briceño Riveros** | gbricenor@ucentral.edu.co | **Asesor y Supervisor** |
 
