@@ -1,13 +1,16 @@
-## **PetMatch - Aplicación Móvil para la Adopción de Mascotas**
+## **PetMatch - Aplicación Móvil para la Adopción de Mascotas en Bogotá**
 
-PetMatch es una aplicación móvil diseñada para facilitar y promover la adopción responsable de mascotas en Bogotá. La aplicación funciona como un puente digital entre refugios de animales y potenciales adoptantes, permitiendo visualizar de manera centralizada los perfiles de mascotas disponibles con información detallada como nombre, edad, sexo, historial de vacunación junto con sus respectivas fotografías. De igual forma, los usuarios podrán filtrar búsquedas por criterios específicos como la especie (perro o gato), el sexo (femenino o masculino) y la ubicación (un barrio especifico de Bogotá). 
+__Conectando huellitas con corazones__
 
-El sistema está desarrollado con un backend basado en servicios REST y una base de datos centralizada que garantiza la gestión segura y actualizada de la información. 
+PetMatch es una aplicación móvil diseñada para facilitar y promover la adopción responsable de mascotas en Bogotá. Su propósito es conectar a los refugios de animales con adoptantes potenciales, ofreciendo una herramienta sencilla para explorar las mascotas disponibles (perros y gatos) por refugio, contactar directamente a los refugios para realizar el proceso de adopción y divulgando la información de las campañas de adopción programadas por los refugios asociados para aumentar su alcance e impacto. Informando de esta manera a los posibles adoptantes sobre los refugios de adopción que existen y que se encuentran cerca de ellos.
 
+PetMatch elimina las barreras de información, haciendo que el proceso de encontrar y contactar refugios sea más eficiente y transparente.
 
-|**Integrantes**|**Correo**|**Rol**|
-|-|-|-|
-|Elizabeth Pérez González| eperezg@ucentral.edu.co| Desarrolladora|
-|Eduard Camilo Bonilla Cardenas| ebonillac1@ucentral.edu.co| Desarrollador|
-|Giovanny Alexander Briceño Riveros| gbricenor@ucentral.edu.co| Supervisor y Asesor|
+## **Información del Equipo de Desarrollo**
+
+| Integrante | Correo | Rol |
+| ---- | ---- | ---- |
+| **Elizabeth Pérez González ** | **eperezg@ucentral.edu.co** | **Desarrolladora** |
+| **Eduard Camilo Bonilla Cardenas** | **ebonillac1@ucentral.edu.co** | **Desarrollador** |
+| **Giovanny Alexander Briceño Riveros** | **gbricenor@ucentral.edu.co** | **Asesor y Supervisor** |
 
