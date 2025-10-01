@@ -1,8 +1,8 @@
 
 > # Sprint backlog 1
-> ### Fecha inicio:( / / )|Fecha fin:( / / )
+> ### Fecha inicio:( 18/09 /2025)|Fecha fin:(23 /09 /2025)
 > ### Miembros del Sprint: Developer Elizabeth | Developer Camilo
-> ### Estado: `Terminado`
+> ## Estado: `Terminado`
 
 
 Código | HU | PHU* | Sprint 1 | Responsable
