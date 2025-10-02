@@ -19,14 +19,14 @@ Los roles asignados para su realización son:
 Adicionalmente se contará con la asesoría y revisión periódica del docente Giovanny Alexander Briceño Riveros, el cual nos proporcionara paulatinamente feedback para la construcción óptima de la app.
 
 ## **Eventos**
-**Sprints:** los Ciclos de trabajo serán en promedio de 10 días máximo 14 (2 semanas) cada uno. Se planificarán 4 sprints en total. Cada sprint producirá un incremento funcional de la aplicación y mínimo se deben completar de 2 a 4 historias de usuario (HU).
+**Sprints:**los Ciclos de trabajo serán en promedio de 10 días máximo 14 (2 semanas) cada uno. Se planificarán 4 sprints en total. Cada sprint producirá un incremento funcional de la aplicación y mínimo se deben completar de 2 a 4 historias de usuario (HU).
 
 **Daily Scrum:**Se realizarán reuniones breves cada 2 días de 15 minutos acorde a la disponibilidad del equipo para sincronizar actividades. Cada miembro debe responder las siguientes preguntas:
 ¿Qué se hizo desde la última reunión?
 ¿Qué se hará hasta la próxima?
 ¿Existen bloqueos o impedimentos?
 
-**Spring Planning:** Esta reunión se realizará al inicio de cada sprint con el fin de planificar las actividades/tareas del Sprint Backlog a completar durante la duración de ese sprint. 
+**Spring Planning:**Esta reunión se realizará al inicio de cada sprint con el fin de planificar las actividades/tareas del Sprint Backlog a completar durante la duración de ese sprint. 
 
 **Sprint Review:**Esta reunión se realizará al final de cada sprint, como máximo durará 2 horas, donde se dejará todo listo para en clase demostrarle el incremento al mentor y stakeholders (nuestros compañeros) para obtener feedback.
 
