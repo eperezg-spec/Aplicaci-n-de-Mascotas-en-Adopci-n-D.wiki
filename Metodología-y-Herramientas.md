@@ -21,7 +21,7 @@ Adicionalmente se contará con la asesoría y revisión periódica del docente G
 ## **Eventos**
 **Sprints:** los Ciclos de trabajo serán en promedio de 10 días máximo 14 (2 semanas) cada uno. Se planificarán 4 sprints en total. Cada sprint producirá un incremento funcional de la aplicación y mínimo se deben completar de 2 a 4 historias de usuario (HU).
 
-**Daily Scrum: **Se realizarán reuniones breves cada 2 días de 15 minutos acorde a la disponibilidad del equipo para sincronizar actividades. Cada miembro debe responder las siguientes preguntas:
+**Daily Scrum:**Se realizarán reuniones breves cada 2 días de 15 minutos acorde a la disponibilidad del equipo para sincronizar actividades. Cada miembro debe responder las siguientes preguntas:
 ¿Qué se hizo desde la última reunión?
 ¿Qué se hará hasta la próxima?
 ¿Existen bloqueos o impedimentos?
