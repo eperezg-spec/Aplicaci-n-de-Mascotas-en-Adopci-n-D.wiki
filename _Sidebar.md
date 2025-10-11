@@ -9,5 +9,6 @@
 * [Historias de usuario](historias-de-usuario)
 * [Backlog](backlog)
 * [Sprint Backlog 1](sprint-backlog-1)
+*[Sprint Backlog 2](sprint-backlog-2)
 #### Desarrollo
 * [Seguimiento](seguimiento)
