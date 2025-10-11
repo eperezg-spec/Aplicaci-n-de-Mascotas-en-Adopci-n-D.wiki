@@ -11,7 +11,7 @@
 |HU 006 | Selección   de la mascota | Como cliente quiero enviar una solicitud de adopción al refugio con mis datos como nombre, dirección, localidad, celular, fecha de nacimiento | Elizabeth|
 |HU 007 | Registrar dueño refugio en sistema | Como dueño de refugio quiero ingresar mis datos como nombre, celular, dirección, fecha de nacimiento| Elizabeth|
 |HU 008 | Ingresar   animal nuevo | Como dueño del refugio quiero realizar el ingreso de un nuevo animal al   sistema con datos como nombre, nombre corto, edad, color, raza para facilitar la elección de los animales | Elizabeth|
-
+|HU 009 | Modificación datos animal | Como dueño del refugio quiero cambiar los datos de un animal como nombre, nombre corto, edad, color, raza para facilitar la elección de los animales | Elizabeth|
 
 
 
