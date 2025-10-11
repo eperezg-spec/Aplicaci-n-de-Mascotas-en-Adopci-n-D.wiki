@@ -3,7 +3,7 @@
 
 |Código | Nombre | Descripción | responsable|
 -- | -- | -- | --
-|HU 001 | Registrar cliente en sistema | Como   cliente quiero registrarme en el sistema para realizar una adopción | Elizabeth|
+|HU 001 | Registrar cliente en sistema | Como   cliente quiero registrarme en el sistema con nombre, celular, dirección, localidad, ocupación para realizar una adopción | Elizabeth|
 |HU 002 | Modificación   datos del cliente | Como cliente quiero cambiar mis datos de registro como teléfono, correo, dirección y ocupación para tener mis datos actualizados | Elizabeth|
 |HU 003 | Registrar refugio en sistema | Como dueño de refugio quiero ingresar los datos del refugio como nombre, dirección, localidad, año fundación | Elizabeth|
 |HU 004 | Modificación datos del refugio | Como dueño de refugio quiero cambiar mis datos de registro como nombre, dirección,  localidad, año fundación | Elizabeth|
