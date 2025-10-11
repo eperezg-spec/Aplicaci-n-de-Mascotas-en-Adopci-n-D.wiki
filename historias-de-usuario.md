@@ -8,7 +8,7 @@
 |HU 003 | Registrar refugio en sistema | Como dueño de refugio quiero ingresar los datos del refugio como nombre, dirección, localidad, año fundación | Elizabeth|
 |HU 004 | Modificación datos del refugio | Como dueño de refugio quiero cambiar mis datos de registro como nombre, dirección,  localidad, año fundación | Elizabeth|
 |HU 005 | Modificación datos del dueño refugio | Como dueño de refugio quiero cambiar mis datos de registro como nombre, celular, dirección, fecha nacimiento | Elizabeth|
-|HU 006 | Selección   de la mascota | Como cliente quiero enviar una solicitud de adopción al refugio con mis datos como nombre, dirección, localidad, celular, fecha de nacimiento | Camilo |
+|HU 006 | Selección   de la mascota | Como cliente quiero seleccionar el animal con nombre, nombre corto, edad, color, raza para una posterior solicitud de adopción | Camilo |
 |HU 007 | Registrar dueño refugio en sistema | Como dueño de refugio quiero ingresar mis datos como nombre, celular, dirección, fecha de nacimiento| Elizabeth|
 |HU 008 | Registrar animal nuevo | Como dueño del refugio quiero realizar el ingreso de un nuevo animal al   sistema con datos como nombre, nombre corto, edad, color, raza para facilitar la elección de los animales | Camilo |
 |HU 009 | Modificación datos animal | Como dueño del refugio quiero cambiar los datos de un animal como nombre, nombre corto, edad, color, raza para facilitar la elección de los animales | Camilo |
@@ -16,6 +16,8 @@
 |HU 011 | Eliminar animal | Como dueño del refugio quiero desactivar un animal con sus datos | Camilo |
 |HU 012 | Eliminar dueño refugio | Como dueño del refugio quiero desactivar mi perfil con mis datos | Elizabeth|
 |HU 013 | Eliminar refugio | Como dueño del refugio quiero desactivar un refugio con sus datos| Elizabeth|
+|HU 014 | crear solicitud de adopción | Como cliente quiero crear una solicitud de adopción con nombre, dirección, localidad, celular, fecha de nacimiento| Elizabeth|
+|HU 015 | Enviar solicitud de adopción | Como cliente quiero enviar una solicitud de adopción al refugio con mis datos como nombre, dirección, localidad, celular, fecha de nacimiento| Elizabeth|
 
 
 
