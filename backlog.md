@@ -2,7 +2,7 @@
 
 |Código | HU | PHU* | Sprint 1 | Sprint 2 | Sprint 3 | Sprint 4 | Responsable|
 -- | -- | -- | -- | -- | -- | -- | --
-|HU 003 | Registrar refugio en sistema | x |   |   | x |   | Elizabeth|
+|HU 003 | Registrar refugio en sistema | x |  x |   |  |   | Elizabeth|
 |HU 008 | Ingresar   animal nuevo | l | x |   |   |   | Camilo|
 |HU 007 | Registrar dueño de refugio en sistema | l | x |   |   |   | Elizabeth|
 |HU 001 | Registrar   cliente en sistema | l | x |   |   |   | Camilo|
