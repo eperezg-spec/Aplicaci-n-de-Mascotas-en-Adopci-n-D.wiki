@@ -3,19 +3,19 @@
 
 |Código | Nombre | Descripción | responsable|
 -- | -- | -- | --
-|HU 001 | Registrar cliente en sistema | Como   cliente quiero registrarme en el sistema con nombre, celular, dirección, localidad, ocupación para realizar una adopción | Elizabeth|
-|HU 002 | Modificación   datos del cliente | Como cliente quiero cambiar mis datos de registro como teléfono, correo, dirección y ocupación para tener mis datos actualizados | Elizabeth|
+|HU 001 | Registrar cliente en sistema | Como   cliente quiero registrarme en el sistema con nombre, celular, dirección, localidad, ocupación para realizar una adopción | Camilo |
+|HU 002 | Modificación   datos del cliente | Como cliente quiero cambiar mis datos de registro como teléfono, correo, dirección y ocupación para tener mis datos actualizados | Camilo|
 |HU 003 | Registrar refugio en sistema | Como dueño de refugio quiero ingresar los datos del refugio como nombre, dirección, localidad, año fundación | Elizabeth|
 |HU 004 | Modificación datos del refugio | Como dueño de refugio quiero cambiar mis datos de registro como nombre, dirección,  localidad, año fundación | Elizabeth|
 |HU 005 | Modificación datos del dueño refugio | Como dueño de refugio quiero cambiar mis datos de registro como nombre, celular, dirección, fecha nacimiento | Elizabeth|
-|HU 006 | Selección   de la mascota | Como cliente quiero enviar una solicitud de adopción al refugio con mis datos como nombre, dirección, localidad, celular, fecha de nacimiento | Elizabeth|
+|HU 006 | Selección   de la mascota | Como cliente quiero enviar una solicitud de adopción al refugio con mis datos como nombre, dirección, localidad, celular, fecha de nacimiento | Camilo |
 |HU 007 | Registrar dueño refugio en sistema | Como dueño de refugio quiero ingresar mis datos como nombre, celular, dirección, fecha de nacimiento| Elizabeth|
-|HU 008 | Registrar animal nuevo | Como dueño del refugio quiero realizar el ingreso de un nuevo animal al   sistema con datos como nombre, nombre corto, edad, color, raza para facilitar la elección de los animales | Elizabeth|
-|HU 009 | Modificación datos animal | Como dueño del refugio quiero cambiar los datos de un animal como nombre, nombre corto, edad, color, raza para facilitar la elección de los animales | Elizabeth|
-|HU 010 | Eliminar cliente| Como cliente quiero desactivar mi perfil junto con mis datos | Elizabeth|
-|HU 011 | Eliminar animal | Como dueño del refugio quiero desactivar un animal con sus datos | Elizabeth|
+|HU 008 | Registrar animal nuevo | Como dueño del refugio quiero realizar el ingreso de un nuevo animal al   sistema con datos como nombre, nombre corto, edad, color, raza para facilitar la elección de los animales | Camilo |
+|HU 009 | Modificación datos animal | Como dueño del refugio quiero cambiar los datos de un animal como nombre, nombre corto, edad, color, raza para facilitar la elección de los animales | Camilo |
+|HU 010 | Eliminar cliente| Como cliente quiero desactivar mi perfil junto con mis datos | Camilo |
+|HU 011 | Eliminar animal | Como dueño del refugio quiero desactivar un animal con sus datos | Camilo |
 |HU 012 | Eliminar dueño refugio | Como dueño del refugio quiero desactivar mi perfil con mis datos | Elizabeth|
-|HU 013 | Modificación datos animal | Como dueño del refugio quiero desactivar un refugio con sus datos| Elizabeth|
+|HU 013 | Eliminar refugio | Como dueño del refugio quiero desactivar un refugio con sus datos| Elizabeth|
 
 
 
