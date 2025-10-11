@@ -39,4 +39,14 @@ HU | Desarrollador | Que he hecho | Que bloqueantes | Que voy a hacer
 [HU 001](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-001)-Registrar cliente en sistema | Camilo | Realice   la conexión de la base de datos | N.H.B | Voy   a realizar pruebas get y post
 [HU 007](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-007)-Registrar dueño refugio en sistema | Elizabeth | Realice   las pruebas con el get y post | N.H.B | Empezar   sprint 2
 [HU 003](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-003)-Registrar refugio en sistema | Elizabeth | Realice   las pruebas con el get y post | N.H.B | Empezar   sprint 2
+***
+>  ### N°4 `Daily 4` Sprint 2
+>  Fecha: 14/10/2025 Hora: 9:00 am
+>  * Invitados > Product owner:
+>  * Asistentes > Scrum master/desarrollador: Elizabeth Perez-Edward Bonilla
 
+HU | Desarrollador | Que he hecho | Que bloqueantes | Que voy a hacer
+-- | -- | -- | -- | --
+[HU 006]-Seleccion de mascota | Elizabeth | |  | 
+[HU 014]-Crear solicitud de adopcion| Elizabeth| | | 
+[HU 015]-Enviar solicitud de adopcion | Elizabeth | | | 
