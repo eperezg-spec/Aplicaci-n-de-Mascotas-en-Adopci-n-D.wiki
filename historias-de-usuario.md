@@ -8,7 +8,7 @@
 |HU 003 | Registrar refugio en sistema | Como dueño de refugio quiero ingresar los datos del refugio como nombre, dirección, localidad, año fundación | Elizabeth|
 |HU 004 | Modificación datos del refugio | Como dueño de refugio quiero cambiar mis datos de registro como nombre, dirección,  localidad, año fundación | Elizabeth|
 |HU 005 | Modificación datos del dueño refugio | Como dueño de refugio quiero cambiar mis datos de registro como nombre, celular, dirección, fecha nacimiento | Elizabeth|
-|HU 006 | Selección   de la mascota | Como   gestor quiero que aquel cliente apto para adoptar pueda seleccionar el animal   que quiere para facilitar el papeleo de la adopción | Elizabeth|
+|HU 006 | Selección   de la mascota | Como cliente quiero enviar una solicitud de adopción al refugio con mis datos como nombre, dirección, localidad, celular, fecha de nacimiento | Elizabeth|
 |HU 007 | Registrar dueño refugio en sistema | Como dueño de refugio quiero ingresar mis datos como nombre, celular, dirección, fecha de nacimiento| Elizabeth|
 |HU 008 | Ingresar   animal nuevo | Como   asistente en veterinaria quiero realizar el ingreso de un nuevo animal al   sistema para facilitar la elección de los animales | Elizabeth|
 
