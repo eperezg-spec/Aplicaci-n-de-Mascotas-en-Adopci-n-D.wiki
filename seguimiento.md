@@ -11,7 +11,7 @@ HU | Desarrollador | Que he hecho | Que bloqueantes | Que voy a hacer
 [HU 008](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-008)-Registrar animal nuevo | Camilo | Realice   un pakcage modelo y la clase animal modelo | N.H.B | Voy   a realizar los packages repositorio, servicio y controlador y crear las   clases animal repositorio, animal servicio y animal controlador
 [HU 001](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-001)-Registrar cliente en sistema | Camilo | Realice la clase cliente modelo en package modelo | N.H.B | Voy   a realizar las clases cliente repositorio, cliente servicio y cliente   controlador dentro de los packages
 [HU 007](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-007)-Registrar dueño refugio en sistema | Elizabeth | Realice   la clase dueño refugio modelo en package modelo | N.H.B | Voy   a realizar las clases dueño refugio repositorio, dueño refugio servicio y dueño refugio controlador dentro de los packages
-[HU 003]-Registrar refugio en sistema | Elizabeth | Realice   la clase refugio modelo en package modelo | N.H.B | Voy   a realizar las clases refugio repositorio, refugio servicio y refugio controlador dentro de los packages
+[HU 003](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-003)-Registrar refugio en sistema | Elizabeth | Realice   la clase refugio modelo en package modelo | N.H.B | Voy   a realizar las clases refugio repositorio, refugio servicio y refugio controlador dentro de los packages
 ***
 >  ### N°2 `Daily 2` Sprint 1
 >  Fecha: 20/09/2025 Hora: 1:00 pm
