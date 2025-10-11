@@ -10,6 +10,11 @@
 |HU 004 | Modificación datos del refugio | x |   |   | x |   | Camilo|
 |HU 002 | Modificación   datos del cliente | l |   | x |   |   | Camilo|
 |HU 005 | Modificación datos dueño del refugio | x |   |   |   | X | Elizabeth|
+|HU 009 | Modificación datos animal| x |   |   |   | X | Camilo|
+|HU 010 | Eliminar cliente | x |   |   |   | X | Camilo|
+|HU 011 | Eliminar animal | x |   |   |   | X | Camilo |
+|HU 012 | Eliminar dueño refugio | x |   |   |   | X | Elizabeth|
+|HU 013 | Eliminar refugio | x |   |   |   | X | Elizabeth|
 
 ### Sprint 1 Backlog
 |Código | HU | PHU* | Sprint 1 | Responsable|
