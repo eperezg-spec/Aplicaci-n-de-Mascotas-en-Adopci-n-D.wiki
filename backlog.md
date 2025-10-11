@@ -7,14 +7,14 @@
 |HU 007 | Registrar dueño de refugio en sistema | l | x |   |   |   | Elizabeth|
 |HU 001 | Registrar   cliente en sistema | l | x |   |   |   | Camilo|
 |HU 006 | Selección   de mascota | l |   | x |   |   | Elizabeth|
-|HU 004 | Modificación datos del refugio | x |   |   | x |   | Camilo|
-|HU 002 | Modificación   datos del cliente | x |   |  | x  |   | Camilo|
-|HU 005 | Modificación datos dueño del refugio | x |   |  | x  |   | Elizabeth|
-|HU 009 | Modificación datos animal| x |   |   |  x |  | Camilo|
-|HU 010 | Eliminar cliente | s |   | x  |   |  | Camilo|
-|HU 011 | Eliminar animal | s |   | x  |   |  | Camilo |
-|HU 012 | Eliminar dueño refugio | s |   | x  |   |  | Elizabeth|
-|HU 013 | Eliminar refugio | s |   | x  |   |  | Elizabeth|
+|HU 004 | Modificación datos del refugio | x |   |   |  | x  | Camilo|
+|HU 002 | Modificación   datos del cliente | x |   |  |   | x  | Camilo|
+|HU 005 | Modificación datos dueño del refugio | x |   |  |   |  x | Elizabeth|
+|HU 009 | Modificación datos animal| x |   |   |   | x | Camilo|
+|HU 010 | Eliminar cliente | s |   |   | x  |  | Camilo|
+|HU 011 | Eliminar animal | s |   |   | x  |  | Camilo |
+|HU 012 | Eliminar dueño refugio | s |   |   |  x |  | Elizabeth|
+|HU 013 | Eliminar refugio | s |   |   | x  |  | Elizabeth|
 |HU 014 | Crear solicitud de adopción| s |   | x  |   |  | Elizabeth|
 |HU 015 | Enviar solicitud de adopción | s |   | x  |   |  | Elizabeth|
 ### Sprint 1 Backlog
