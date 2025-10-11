@@ -25,7 +25,7 @@
 |HU 001 | Registrar cliente en sistema | l | x | Camilo|
 |HU 003 | Registrar refugio en sistema | l | x | Elizabeth|
 ### Sprint 2 Backlog
-|Código | HU | PHU* | Sprint 1 | Responsable|
+|Código | HU | PHU* | Sprint 2 | Responsable|
 -- | -- | -- | -- | --
 |HU 006 | Seleccion de mascota | l | x | Elizabeth|
 |HU 014 | Crear solicitud de adopción| l | x | Elizabeth|
