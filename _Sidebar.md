@@ -11,4 +11,5 @@
 * [Sprint Backlog 1](sprint-backlog-1)
 * [Sprint Backlog 2](sprint-backlog-2)
 #### Desarrollo
-* [Seguimiento](seguimiento)
+* [Seguimiento Sprint 1](seguimiento)
+* [Seguimiento Sprint 2](seguimiento)
