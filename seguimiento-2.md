@@ -25,3 +25,14 @@ HU | Desarrollador | Que he hecho | Que bloqueantes | Que voy a hacer
 >  Fecha: 16/10/2025 Hora: 9:00 am
 >  * Invitados > Product owner:
 >  * Asistentes > Scrum master/desarrollador: Elizabeth Perez-Edward Bonilla
+
+HU | Desarrollador | Que he hecho | Que bloqueantes | Que voy a hacer
+-- | -- | -- | -- | --
+[HU 006](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-006)-Seleccion de mascota | Elizabeth |- | - |- 
+[HU 014](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-014)-Crear solicitud de adopcion| Camilo| Realice vista crear solicitud de adopcion| N.H.B|Conexión con el Backend 
+[HU 015](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-015)-Enviar solicitud de adopcion | Camilo |Realic vista crear solicitud de adopcion|N.H.B |Conexión con el backend
+
+`Deuda técnica`
+HU | Desarrollador | Que he hecho | Que bloqueantes | Que voy a hacer
+-- | -- | -- | -- | --
+[HU 006](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-006)-Seleccion de mascota | Elizabeth |- |Poseo bloqueante con las vistas con lo que ha sido instalación de flutter en intellij|- 
