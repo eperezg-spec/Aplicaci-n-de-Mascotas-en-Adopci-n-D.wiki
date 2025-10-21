@@ -29,8 +29,8 @@ HU | Desarrollador | Que he hecho | Que bloqueantes | Que voy a hacer
 HU | Desarrollador | Que he hecho | Que bloqueantes | Que voy a hacer
 -- | -- | -- | -- | --
 [HU 006](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-006)-Seleccion de mascota | Elizabeth |- | - |- 
-[HU 014](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-014)-Crear solicitud de adopcion| Camilo| Realice vista crear solicitud de adopcion| N.H.B|Conexión con el Backend 
-[HU 015](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-015)-Enviar solicitud de adopcion | Camilo |Realic vista crear solicitud de adopcion|N.H.B |Conexión con el backend
+[HU 014](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-014)-Crear solicitud de adopcion| Camilo| No he echo nada| N.H.B|Vistas solicitud adopcion y Conexión con el Backend 
+[HU 015](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-015)-Enviar solicitud de adopcion | Camilo |No he echo nada|N.H.B |Vistas envio slicitud adopcion y Conexión con el backend
 
 `Deuda técnica`
 HU | Desarrollador | Que he hecho | Que bloqueantes | Que voy a hacer
