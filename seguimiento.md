@@ -40,7 +40,7 @@ HU | Desarrollador | Que he hecho | Que bloqueantes | Que voy a hacer
 [HU 007](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-007)-Registrar dueño refugio en sistema | Elizabeth | Realice   las pruebas con el get y post | N.H.B | Realizare las vistas de registrar dueño refugio en sistema
 [HU 003](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-003)-Registrar refugio en sistema | Elizabeth | Realice   las pruebas con el post | N.H.B | Realizare las vistas de registrar refugio en sistema
 
->  ### N°3 plus `Daily 3 plus` Sprint 1
+>  ### N°4 `Daily 4` Sprint 1
 >  Fecha: 24/09/2025 Hora: 9:00 am
 >  * Invitados > Product owner:
 >  * Asistentes > Scrum master/desarrollador: Elizabeth Perez-Edward Bonilla
