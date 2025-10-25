@@ -29,10 +29,27 @@ HU | Desarrollador | Que he hecho | Que bloqueantes | Que voy a hacer
 HU | Desarrollador | Que he hecho | Que bloqueantes | Que voy a hacer
 -- | -- | -- | -- | --
 [HU 006](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-006)-Seleccion de mascota | Elizabeth |- | - |- 
-[HU 014](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-014)-Crear solicitud de adopcion| Camilo| No he echo nada| N.H.B|Vistas solicitud adopcion y Conexión con el Backend 
-[HU 015](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-015)-Enviar solicitud de adopcion | Camilo |No he echo nada|N.H.B |Vistas envio slicitud adopcion y Conexión con el backend
+[HU 014](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-014)-Crear solicitud de adopcion| Camilo| No he echo nada| N.H.B| Vistas solicitud adopcion y Conexión con el Backend 
+[HU 015](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-015)-Enviar solicitud de adopcion | Camilo |No he echo nada|N.H.B |Vistas envió solicitud adopcion y Conexión con el backend
 
-`Deuda técnica`
+`Deuda técnica Elizabeth`
 HU | Desarrollador | Que he hecho | Que bloqueantes | Que voy a hacer
 -- | -- | -- | -- | --
-[HU 006](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-006)-Seleccion de mascota | Elizabeth |- |Poseo bloqueante con las vistas con lo que ha sido instalación de flutter en intellij|- 
+[HU 006](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-006)-Seleccion de mascota | Elizabeth |- |Poseo bloqueante con las vistas con lo que ha sido instalación de flutter en intellij|- Voy a generar las dos vistas de refugio y dueño de refugio para el registro que eran parte del bloqueante del sprint 1
+
+***
+
+
+`Deuda técnica Camilo`
+HU | Desarrollador | Que he hecho | Que bloqueantes | Que voy a hacer
+-- | -- | -- | -- | --
+[HU 014](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-014)-Crear solicitud de adopcion| Camilo| -| conexión de la app al servidor o backend|Vistas solicitud adopcion y Conexión con el Backend 
+[HU 015](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-015)-Enviar solicitud de adopcion | Camilo |-|conexión de la app al servidor o backend |Vistas envió solicitud adopción y Conexión con el backend
+
+`Finalice deuda técnica Elizabeth`
+HU | Desarrollador | Que he hecho | Que bloqueantes | Que voy a hacer
+-- | -- | -- | -- | --
+[HU 006](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-006)-Seleccion de mascota | Elizabeth |- Realice las dos pantallas de refugio y dueño de refugio en el menú |N.H.B|- Voy a generar la conexión con Api rest y hacer la vista y la funcionalidad de consulta de mascota
+
+
+
