@@ -12,7 +12,7 @@
 |HU 005 | Modificación datos dueño del refugio | x |   |  |   |  x | Elizabeth|
 |HU 009 | Modificación datos animal| x |   |   |   | x | Camilo|
 |HU 010 | Eliminar cliente | s |   |   | x  |  | Camilo|
-|HU 011 | Estado de adopción animal | s |   |   | x  |  | Camilo |
+|HU 011 | Cambiar estado de adopción animal | s |   |   | x  |  | Camilo |
 |HU 012 | Eliminar dueño refugio | s |   |   |  x |  | Elizabeth|
 |HU 013 | Eliminar refugio | s |   |   | x  |  | Elizabeth|
 |HU 014 | Crear solicitud de adopción| l |   | x  |   |  | Elizabeth|
@@ -35,7 +35,7 @@
 |Código | HU | PHU* | Sprint 2 | Responsable|
 -- | -- | -- | -- | --
 HU 010 | Eliminar cliente | s | x | Camilo
-HU 011 | Estado de adopción animal | s | x | Camilo
+HU 011 | Cambiar estado de adopción animal | s | x | Camilo
 HU 012 | Eliminar dueño refugio | s | x | Elizabeth
 HU 013 | Eliminar refugio | s | x | Elizabeth
 
