@@ -1,5 +1,5 @@
 > # Sprint backlog 3
-> ### Fecha inicio:( 06/10 /2025)|Fecha fin:(15/11 /2025)
+> ### Fecha inicio:( 26/10 /2025)|Fecha fin:(15/11 /2025)
 > ### Miembros del Sprint: Developer Elizabeth | Developer Camilo
 > ## Estado: `Iniciado`
 Código | HU | PHU* | Sprint 2 | Responsable
