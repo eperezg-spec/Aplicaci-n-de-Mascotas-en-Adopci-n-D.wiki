@@ -17,7 +17,7 @@
 |HU 013 | Eliminar refugio | s |   |   | x  |  | Elizabeth|
 |HU 014 | Crear solicitud de adopción| l |   | x  |   |  | Elizabeth|
 |HU 015 | Enviar solicitud de adopción | l |   | x  |   |  | Elizabeth|
-|HU 015 | Eliminar mascota de la página | l |   | x  |   |  | Elizabeth|
+|HU 016 | Eliminar mascota de la página | l |   | x  |   |  | Elizabeth|
 ### Sprint 1 Backlog
 |Código | HU | PHU* | Sprint 1 | Responsable|
 -- | -- | -- | -- | --
