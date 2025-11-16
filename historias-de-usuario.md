@@ -13,7 +13,7 @@
 |HU 008 | Registrar animal nuevo | Como dueño del refugio quiero realizar el ingreso de un nuevo animal al   sistema con datos como nombre, nombre corto, edad, color, raza para facilitar la elección de los animales | Camilo |
 |HU 009 | Modificación datos animal | Como dueño del refugio quiero cambiar los datos de un animal como nombre, nombre corto, edad, color, raza para facilitar la elección de los animales | Camilo |
 |HU 010 | Eliminar cliente| Como cliente quiero desactivar mi perfil junto con mis datos | Camilo |
-|HU 011 | Eliminar animal | Como dueño del refugio quiero desactivar un animal con sus datos | Camilo |
+|HU 011 | Cambiar estado de adopción animal | Como dueño del refugio quiero actualizar el estado de la mascota de en adopción a ya adoptada | Camilo |
 |HU 012 | Eliminar dueño refugio | Como dueño del refugio quiero desactivar mi perfil con mis datos | Elizabeth|
 |HU 013 | Eliminar refugio | Como dueño del refugio quiero desactivar un refugio con sus datos| Elizabeth|
 |HU 014 | crear solicitud de adopción | Como cliente quiero crear una solicitud de adopción con nombre, dirección, localidad, celular, fecha de nacimiento y datos del animal seleccionado nombre, nombre corto, raza, color, edad| Elizabeth|
