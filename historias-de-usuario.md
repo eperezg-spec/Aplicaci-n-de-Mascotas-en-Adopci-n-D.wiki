@@ -18,6 +18,4 @@
 |HU 013 | Eliminar refugio | Como dueño del refugio quiero desactivar un refugio con sus datos| Elizabeth|
 |HU 014 | crear solicitud de adopción | Como cliente quiero crear una solicitud de adopción con nombre, dirección, localidad, celular, fecha de nacimiento y datos del animal seleccionado nombre, nombre corto, raza, color, edad| Elizabeth|
 |HU 015 | Enviar solicitud de adopción | Como cliente quiero enviar una solicitud de adopción al refugio con mis datos y los del animal que seleccione| Elizabeth|
-
-
-
+|HU 016 | Actualizar las mascotas de la página | Como cliente deseo ver actualizado el portal para ver que mascotas hay en adopción| Elizabeth|
