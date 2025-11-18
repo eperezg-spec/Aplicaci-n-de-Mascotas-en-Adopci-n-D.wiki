@@ -5,7 +5,7 @@
 ---------
 #### Análisis
 * [Requerimientos](requerimientos)
-* [Casos de uso](casos-de-uso)
+
 * [Historias de usuario](historias-de-usuario)
 * [Backlog](backlog)
 * [Sprint Backlog 1](sprint-backlog-1)
