@@ -15,4 +15,7 @@ PetMatch elimina las barreras de información, haciendo que el proceso de encont
 | Giovanny Alexander Briceño Riveros | gbricenor@ucentral.edu.co | Asesor y Supervisor |
 
 * Enlace Repositorio Flutter https://github.com/estudiante1000/WEBFLUTTERRefugios    
+Flutter es el Frontend en el se implementa el protocolo http
 * Enlace Repositorio Spring Boot https://github.com/cami-v86b/Mi_proyecto_on_git_Camilo_Elizabeth
+SpringBoot es el Backend, en el se implementa la base de datos en PostgreSQL
+
