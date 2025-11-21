@@ -12,7 +12,7 @@ HU | Desarrollador | Que he hecho | Que bloqueantes | Que voy a hacer
 `Trabaje en deuda técnica Elizabeth`
 HU | Desarrollador | Que he hecho | Que bloqueantes | Que voy a hacer
 -- | -- | -- | -- | --
-[HU 006](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-6)-Seleccion de mascota | Elizabeth |- |Esta realizando la conexión de la vista con el backend |realizare la conexión de la vista con el backend
+[HU 006](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-006)-Seleccion de mascota | Elizabeth |- |Esta realizando la conexión de la vista con el backend |realizare la conexión de la vista con el backend
 
 `Trabaje en deuda técnica Camilo`
 HU | Desarrollador | Que he hecho | Que bloqueantes | Que voy a hacer
@@ -37,7 +37,7 @@ HU | Desarrollador | Que he hecho | Que bloqueantes | Que voy a hacer
 `Trabaje en deuda técnica Elizabeth`
 HU | Desarrollador | Que he hecho | Que bloqueantes | Que voy a hacer
 -- | -- | -- | -- | --
-[HU 006](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-6)-Seleccion de mascota | Elizabeth |Trabaje superar bloqueante |Esta realizando la conexión de la vista con el backend |realizare la conexión de la vista con el backend
+[HU 006](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-006)-Seleccion de mascota | Elizabeth |Trabaje superar bloqueante |Esta realizando la conexión de la vista con el backend |realizare la conexión de la vista con el backend
 
 `Trabaje en deuda técnica Camilo`
 HU | Desarrollador | Que he hecho | Que bloqueantes | Que voy a hacer
@@ -62,7 +62,7 @@ HU | Desarrollador | Que he hecho | Que bloqueantes | Que voy a hacer
 `deuda técnica Elizabeth`
 HU | Desarrollador | Que he hecho | Que bloqueantes | Que voy a hacer
 -- | -- | -- | -- | --
-[HU 006](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-6)-Seleccion de mascota | Elizabeth |- Esta realizando la conexión de la vista con el backend |N.H.B|- Voy a generar la conexión con Api rest y la funcionalidad de consulta de mascota
+[HU 006](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-006)-Seleccion de mascota | Elizabeth |- Esta realizando la conexión de la vista con el backend |N.H.B|- Voy a generar la conexión con Api rest y la funcionalidad de consulta de mascota
 
 `Finalice deuda técnica Camilo`
 HU | Desarrollador | Que he hecho | Que bloqueantes | Que voy a hacer
