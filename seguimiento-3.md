@@ -17,8 +17,8 @@ HU | Desarrollador | Que he hecho | Que bloqueantes | Que voy a hacer
 `Trabaje en deuda técnica Camilo`
 HU | Desarrollador | Que he hecho | Que bloqueantes | Que voy a hacer
 -- | -- | -- | -- | --
-[HU 014](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-14)-Crear solicitud de adopcion| Camilo| - | conexión de la app al servidor o backend y Vistas solicitud adopcion| conexión de la app al servidor o backend y Vistas solicitud adopcion
-[HU 015](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-15)-Enviar solicitud de adopcion | Camilo |-|Vistas envió solicitud adopción y Conexión con el backend|Vistas envió solicitud adopción y Conexión con el backend
+[HU 014](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-014)-Crear solicitud de adopcion| Camilo| - | conexión de la app al servidor o backend y Vistas solicitud adopcion| conexión de la app al servidor o backend y Vistas solicitud adopcion
+[HU 015](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-015)-Enviar solicitud de adopcion | Camilo |-|Vistas envió solicitud adopción y Conexión con el backend|Vistas envió solicitud adopción y Conexión con el backend
 
 
 
@@ -42,8 +42,8 @@ HU | Desarrollador | Que he hecho | Que bloqueantes | Que voy a hacer
 `Trabaje en deuda técnica Camilo`
 HU | Desarrollador | Que he hecho | Que bloqueantes | Que voy a hacer
 -- | -- | -- | -- | --
-[HU 014](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-14)-Crear solicitud de adopcion| Camilo| Trabaje superar bloqueante | conexión de la app al servidor o backend y Vistas solicitud adopcion| conexión de la app al servidor o backend y Vistas solicitud adopcion
-[HU 015](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-15)-Enviar solicitud de adopcion | Camilo |Trabaje superar bloqueante|Vistas envió solicitud adopción y Conexión con el backend|Vistas envió solicitud adopción y Conexión con el backend
+[HU 014](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-014)-Crear solicitud de adopcion| Camilo| Trabaje superar bloqueante | conexión de la app al servidor o backend y Vistas solicitud adopcion| conexión de la app al servidor o backend y Vistas solicitud adopcion
+[HU 015](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-015)-Enviar solicitud de adopcion | Camilo |Trabaje superar bloqueante|Vistas envió solicitud adopción y Conexión con el backend|Vistas envió solicitud adopción y Conexión con el backend
 
 
 
@@ -67,5 +67,5 @@ HU | Desarrollador | Que he hecho | Que bloqueantes | Que voy a hacer
 `Finalice deuda técnica Camilo`
 HU | Desarrollador | Que he hecho | Que bloqueantes | Que voy a hacer
 -- | -- | -- | -- | --
-[HU 014](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-14)-Crear solicitud de adopcion| Camilo| conexión de la app al servidor o backend y Vistas solicitud adopcion | N.H.B| Ajustarle detalles
-[HU 015](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-15)-Enviar solicitud de adopcion | Camilo |Vistas envió solicitud adopción y Conexión con el backend|N.H.B| Ajustar detalles
+[HU 014](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-014)-Crear solicitud de adopcion| Camilo| conexión de la app al servidor o backend y Vistas solicitud adopcion | N.H.B| Ajustarle detalles
+[HU 015](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-015)-Enviar solicitud de adopcion | Camilo |Vistas envió solicitud adopción y Conexión con el backend|N.H.B| Ajustar detalles
