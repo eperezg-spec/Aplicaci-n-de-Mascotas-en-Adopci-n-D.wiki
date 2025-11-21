@@ -22,6 +22,7 @@ SpringBoot es el Backend, en el se implementa la base de datos en PostgreSQL
 ***
 |Diagrama de Despliegue|
 |--|
-|![Diagrama de Despliegue](https://github.com/user-attachments/assets/be235984-3215-41f4-b8dc-4a6fc00fce7b)|
+|![Diagrama de Despliegue](https://github.com/user-attachments/assets/2b93f8cc-9056-4fac-aed8-67717bb145c6)|
+
 
 
