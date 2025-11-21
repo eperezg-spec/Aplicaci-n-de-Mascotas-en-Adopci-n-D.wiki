@@ -20,6 +20,8 @@ Flutter es el Frontend en el se implementa el protocolo http
 SpringBoot es el Backend, en el se implementa la base de datos en PostgreSQL
 
 ***
-![Diagrama de Despliegue](https://github.com/user-attachments/assets/be235984-3215-41f4-b8dc-4a6fc00fce7b)
+|Diagrama de Despliegue|
+--
+|![Diagrama de Despliegue](https://github.com/user-attachments/assets/be235984-3215-41f4-b8dc-4a6fc00fce7b)|
 
 
