@@ -8,7 +8,7 @@
 |HU 012 y HU 013 a cargo de Elizabeth, Que debió presentar: Añadir la eliminación de refugio y dueño de refugio|
 |HU 012 y HU 013 a cargo de Elizabeth, Que presento: Nada|
 
-|Deuda técnica|
+|Se completo deuda técnica|
 |--|
 |HU desarrollados en el sprint 3|
 |HU 001, HU 007 y HU 003 Se desarrollaron las HU que se debían eran parte del Sprint 1|
