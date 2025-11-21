@@ -14,5 +14,5 @@ PetMatch elimina las barreras de información, haciendo que el proceso de encont
 | Eduard Camilo Bonilla Cardenas | ebonillac1@ucentral.edu.co | Desarrollador |
 | Giovanny Alexander Briceño Riveros | gbricenor@ucentral.edu.co | Asesor y Supervisor |
 
-Enlace Repositorio Flutter https://github.com/estudiante1000/WEBFLUTTERRefugios
-Enlace Repositorio Spring Boot https://github.com/cami-v86b/Mi_proyecto_on_git_Camilo_Elizabeth
+* Enlace Repositorio Flutter https://github.com/estudiante1000/WEBFLUTTERRefugios    
+* Enlace Repositorio Spring Boot https://github.com/cami-v86b/Mi_proyecto_on_git_Camilo_Elizabeth
