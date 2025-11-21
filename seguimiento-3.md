@@ -5,10 +5,10 @@
 
 HU | Desarrollador | Que he hecho | Que bloqueantes | Que voy a hacer
 -- | -- | -- | -- | --
-[HU 010]-Eliminar cliente | Camilo |No hice nada | N.H.B | Nada
-[HU 011]-Cambiar estado de adopcion| Camilo| No hice nada | N.H.B| Nada
-[HU 012]-Eliminar dueño refugio| Elizabeth |No hice nada |N.H.B |Nada
-[HU 013]-Eliminar refugio| Elizabeth |No hice nada|N.H.B |Nada
+[HU 010](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-10)-Eliminar cliente | Camilo |No hice nada | N.H.B | Nada
+[HU 011](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-11)-Cambiar estado de adopcion| Camilo| No hice nada | N.H.B| Nada
+[HU 012](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-12)-Eliminar dueño refugio| Elizabeth |No hice nada |N.H.B |Nada
+[HU 013](https://github.com/eperezg-spec/Aplicaci-n-de-Mascotas-en-Adopci-n-D/wiki/HU-13)-Eliminar refugio| Elizabeth |No hice nada|N.H.B |Nada
 `Trabaje en deuda técnica Elizabeth`
 HU | Desarrollador | Que he hecho | Que bloqueantes | Que voy a hacer
 -- | -- | -- | -- | --
